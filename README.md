@@ -3,6 +3,14 @@
 
 A simple and interactive List Manager built using React, TypeScript, and CSS. Users can add items to a list, view them dynamically, and remove individual items with a click.
 
+## Application Preview
+
+<img width="673" height="590" alt="Screenshot 2026-12-24 at 12 39 27 PM" src="https://github.com/user-attachments/assets/67ca3c54-2338-4095-9540-7a0d4185d654" />
+
+## Live Demo
+
+[View Live Application](https://list-manager-sandy.vercel.app/)
+
 ## Features
 
 - Add new items to the list.
@@ -33,7 +41,7 @@ A simple and interactive List Manager built using React, TypeScript, and CSS. Us
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/kashif0014/list-manager
 ```
 
 Navigate to the project:
